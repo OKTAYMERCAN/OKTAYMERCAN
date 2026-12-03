@@ -27,12 +27,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/OKTAYMERCAN/Digital-Jigsaw-Table">
-        <img src="https://github.com/user-attachments/assets/c88ee3a0-cf30-4726-83d1-78a6e82735c2" alt="Digital Jigsaw Table" width="100%">
+      <a href="https://github.com/OKTAYMERCAN/Universal-7zip-GUI">
+        <img src="https://raw.githubusercontent.com/OKTAYMERCAN/Universal-7zip-GUI/main/screenshots/main_oled.png" alt="Universal 7-Zip GUI" width="100%">
       </a>
-      <h3><a href="https://github.com/OKTAYMERCAN/Digital-Jigsaw-Table">🧩 Digital Jigsaw Table</a></h3>
-      <p>Turns any image into a jigsaw puzzle with 12 to 20,000 pieces. Runs offline as a single HTML file, saves your progress automatically, and offers Turkish and English interfaces.</p>
-      <p><code>Browser</code> <code>Single file</code> <code>Offline</code></p>
+      <h3><a href="https://github.com/OKTAYMERCAN/Universal-7zip-GUI">🗜️ Universal 7-Zip GUI</a></h3>
+      <p>A native desktop program for the 7-Zip console version, with right-click entries for your file manager (Dolphin, Nautilus, Explorer, Finder), benchmark, checksum and test windows, and 8 languages. 7-Zip itself is not bundled, so updating it is just copying files.</p>
+      <p><code>Rust</code> <code>7-Zip</code> <code>Cross-platform</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/OKTAYMERCAN/one-file-mbox-and-eml-viewer">
@@ -53,11 +53,11 @@
       <p><code>Browser</code> <code>Single file</code> <code>Offline</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/OKTAYMERCAN/Image-Comparison-Tool">
-        <img src="https://github.com/user-attachments/assets/a2979af9-ef59-4cb5-a044-90052b431d1d" alt="Image Comparison Tool" width="100%">
+      <a href="https://github.com/OKTAYMERCAN/Digital-Jigsaw-Table">
+        <img src="https://github.com/user-attachments/assets/c88ee3a0-cf30-4726-83d1-78a6e82735c2" alt="Digital Jigsaw Table" width="100%">
       </a>
-      <h3><a href="https://github.com/OKTAYMERCAN/Image-Comparison-Tool">🖼️ Image Comparison Tool</a></h3>
-      <p>A comparison tool that puts two images side by side so you can easily spot the differences.</p>
+      <h3><a href="https://github.com/OKTAYMERCAN/Digital-Jigsaw-Table">🧩 Digital Jigsaw Table</a></h3>
+      <p>Turns any image into a jigsaw puzzle with 12 to 20,000 pieces. Runs offline as a single HTML file, saves your progress automatically, and offers Turkish and English interfaces.</p>
       <p><code>Browser</code> <code>Single file</code> <code>Offline</code></p>
     </td>
   </tr>
